@@ -26,7 +26,7 @@ const DEFAULTS = {
     { img: 'Desktop.png', en: 'Download free study notes', ne: 'निःशुल्क अध्ययन नोट डाउनलोड गर्नुहोस्', color: '#8a5a00', link: '#downloads' }
   ],
   slides: [
-    { img: '/images/12345.png', bg: 'linear-gradient(135deg,#14213d,#3a5a98)',
+    { img: 'Desktop.png', bg: 'linear-gradient(135deg,#14213d,#3a5a98)',
       en: ['Learn with clarity', 'Step-by-step lessons for every level.'], ne: ['स्पष्ट रूपमा सिक्नुहोस्', 'हरेक तहका लागि चरणबद्ध पाठहरू।'] },
     { img: 'math.png', bg: 'linear-gradient(135deg,#6b0f2a,#b3123a)',
       en: ['Practice that counts', 'Model questions and mock tests you can trust.'], ne: ['अर्थपूर्ण अभ्यास', 'भरपर्दा नमुना प्रश्न र मक अभ्यास।'] },
