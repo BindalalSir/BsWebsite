@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bindalal Sir – Empowering Aspirations Across Nepal</title>
+<meta name="description" content="Bindalal Sir: courses, publications, videos and downloads for students across Nepal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Sticky block: flash news + header -->
+<div class="top" id="top">
+  <div class="flash">
+    <span class="flash-label" data-i18n="flash">Highlights</span>
+    <div class="marquee"><div class="track" id="newsTrack"></div></div>
+    <button class="lang" id="langBtn" type="button" aria-label="Change language">नेपाली</button>
+  </div>
+
+  <header class="hdr">
+    <nav class="nav nav-left" id="navLeft" aria-label="Main">
+      <a href="#home" data-i18n="home">Home</a>
+      <a href="#courses" data-i18n="courses">Courses</a>
+      <a href="#downloads" data-i18n="downloads">Downloads</a>
+      <a href="#publications" data-i18n="publications">Publications</a>
+      <a href="#videos" data-i18n="videos">Videos</a>
+    </nav>
+
+    <a class="brand" href="#home" aria-label="Bindalal Sir home">
+      <img src="logo.png" alt="Bindalal Sir logo" id="logo" width="84" height="84">
+      <span class="slogan" data-i18n="slogan">Empowering Aspirations Across Nepal</span>
+    </a>
+
+    <nav class="nav nav-right" id="navRight" aria-label="More">      
+      <a href="#about" data-i18n="about">About</a>
+      <a href="#contact" data-i18n="contact">Contact</a>
+      <button type="button" id="searchBtn" data-i18n="search">Search</button>
+      <button type="button" id="studentBtn" data-i18n="student">Student Portal</button>
+      <button type="button" id="adminBtn" class="admin" data-i18n="admin">Admin</button>
+    </nav>
+
+    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </header>
+</div>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <aside class="ads" aria-label="Advertisements">
+      <h2 data-i18n="ads">Announcements</h2>
+      <div class="ad-stage" id="adStage"></div>
+    </aside>
+
+    <div class="gallery" id="gallery" aria-roledescription="carousel">
+      <div class="slides" id="slides"></div>
+      <div class="caption">
+        <h1 id="heroTitle"></h1>
+        <p id="heroSub"></p>
+        <a class="btn" href="#courses" data-i18n="browse">Browse courses</a>
+      </div>
+      <div class="dots" id="dots"></div>
+    </div>
+  </section>
+
+  <!-- Courses -->
+  <section class="sec alt" id="courses">
+    <h2 data-i18n="courses">Courses</h2>
+    <p class="note" data-i18n="courseNote">Choose a course, pay by QR or bank transfer, and send us your payment details. We confirm your access after verification.</p>
+    <div class="grid" id="courseGrid"></div>
+  </section>
+
+  <!-- Downloads -->
+  <section class="sec" id="downloads">
+    <h2 data-i18n="downloads">Downloads</h2>
+    <ul class="dl" id="dlList"></ul>  
+  </section>
+
+  <!-- Videos -->
+  <section class="sec alt" id="videos">
+    <h2 data-i18n="videos">Videos</h2>
+    <div class="grid" id="videoGrid"></div>
+  </section>
+
+  <!-- Publications -->
+  <section class="sec" id="publications">
+    <h2 data-i18n="publications">Publications</h2>
+    <div class="grid" id="pubGrid"></div>
+  </section>
+
+  <!-- Linking Contents -->
+  <div style="display: flex;">
+    <p style="text-align:center; margin:20px;">
+    <a href="/downloads/set1 Simulation/index.html"
+     style="display:inline-block; padding:12px 24px; background:#c40404; color:#ffffff; border-radius:8px; text-decoration:none;">
+    📘 Class 10 Maths Q&amp;A – Set 1 (Free)
+    </a>
+    </p>
+
+    <p style="text-align:center; margin:20px;">
+    <a href="/downloads/set2 Simulation/index.html"
+     style="display:inline-block; padding:12px 24px; background:#c40404; color:#ffffff; border-radius:8px; text-decoration:none;">
+    📘 Class 10 Maths Q&amp;A – Set 2 (Free)
+    </a>
+    </p>
+
+    <p style="text-align:center; margin:20px;">
+    <a href="#"
+     style="display:inline-block; padding:12px 24px; background:#c40404; color:#ffffff; border-radius:8px; text-decoration:none;">
+    📘 Class 10 Maths Q&amp;A – Set 3 (Free)
+    </a>
+    </p>
+
+    <p style="text-align:center; margin:20px;">
+    <a href="#"
+     style="display:inline-block; padding:12px 24px; background:#c40404; color:#ffffff; border-radius:8px; text-decoration:none;">
+    📘 Class 10 Maths Q&amp;A – Set 4 (Free)
+    </a>
+    </p>
+  </div>
+
+  <!-- About -->
+  <section class="sec" id="about">
+    <h2 data-i18n="about">About</h2>
+    <p class="lead" data-i18n="aboutText">Bindalal Sir helps students from every corner of Nepal prepare for exams and build the careers they want, with clear lessons, practice material and guidance you can follow at your own pace.</p>
+  </section>
+
+  <!-- Contact -->
+  <section class="sec alt" id="contact">
+    <h2 data-i18n="contact">Contact</h2>
+    <div class="contact">
+      <div>
+        <p><strong data-i18n="phone">Phone</strong><br>+977-9849769408</p>
+        <p><strong data-i18n="email">Email</strong><br>bindalalsir1@gmail.com</p>
+        <p><strong data-i18n="address">Address</strong><br>Gaur, Rautahat, Nepal</p>
+      </div>
+      <form id="contactForm">
+        <label><span data-i18n="name">Name</span><input name="name" required></label>
+        <label><span data-i18n="phone">Phone</span><input name="phone" required></label>
+        <label><span data-i18n="message">Message</span><textarea name="message" rows="4" required></textarea></label>
+        <button class="btn" type="submit" data-i18n="send">Send message</button>
+        <p class="status" id="contactStatus" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- Bindalal advertisement  videos Section Starting from here-->
+<div style="max-width:600px; margin:20px auto; text-align:center;">
+  <h3>Free Preview: Crash Course</h3>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/U7_XLA9kgXU?si=nbo1NWi1SVvz8DRR" 
+title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; 
+gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+  <p>Want to watch the full video?</p>
+
+  <button type="button" data-buy="10"
+    style="padding:12px 24px; background:#1a73e8; color:white; border:0; border-radius:6px; cursor:pointer;">
+    Buy Full Course
+  </button>
+</div>
+<!-- Bindalal advertisement  videos Section ended-->
+
+<footer class="foot">
+  <p>© <span id="year"></span> Bindalal Sir · <span data-i18n="slogan">Empowering Aspirations Across Nepal</span></p>
+</footer>
+
+<!-- Buy course dialog -->
+<dialog id="payDlg">
+  <button class="close" data-close aria-label="Close">×</button>
+  <h3 id="payTitle"></h3>
+  <p class="price" id="payPrice"></p>
+  <h4 data-i18n="payStep1">1. Pay using any one option</h4>
+  <div class="qrs" id="qrs"></div>
+  <dl class="bank" id="bank"></dl>
+  <h4 data-i18n="payStep2">2. Send your payment details</h4>
+  <form id="orderForm">
+    <label><span data-i18n="name">Name</span><input name="name" required></label>
+    <label><span data-i18n="phone">Phone</span><input name="phone" required></label>
+    <label><span data-i18n="email">Email</span><input name="email" type="email" required></label>
+    <label><span data-i18n="txn">Transaction / reference ID</span><input name="txn" required></label>
+    <label><span data-i18n="proof">Payment screenshot (optional)</span><input name="proof" type="file" accept="image/*"></label>
+    <button class="btn" type="submit" data-i18n="submitOrder">Submit payment</button>
+    <p class="status" id="orderStatus" role="status"></p>
+  </form>
+</dialog>
+
+<!-- Search dialog -->
+<dialog id="searchDlg">
+  <button class="close" data-close aria-label="Close">×</button>
+  <h3 data-i18n="search">Search</h3>
+  <input id="searchInput" type="search" placeholder="Courses, publications, videos…" autocomplete="off">
+  <ul class="results" id="searchResults"></ul>
+</dialog>
+
+<!-- Auth / portal dialog -->
+<dialog id="authDlg">
+  <button class="close" data-close aria-label="Close">×</button>
+  <div id="authBody"></div>
+</dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
