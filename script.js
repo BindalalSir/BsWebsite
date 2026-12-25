@@ -21,12 +21,12 @@ const DEFAULTS = {
     { en: 'Pay by QR or bank transfer and get access to our Courses, Videos and Publications.', ne: 'QR वा बैंक ट्रान्सफरबाट भुक्तानी गर्नुहोस्, सबै कोर्स र भिडियोमा पहुँच पाउनुहोस्।' }
   ],
   ads: [
-    { img: 'Desktop.png', en: 'Early-bird discount on new batches', ne: 'नयाँ ब्याचमा अग्रिम छुट', color: '#b3123a', link: '#courses' },
+    { img: '/images/12345.png', en: 'Early-bird discount on new batches', ne: 'नयाँ ब्याचमा अग्रिम छुट', color: '#b3123a', link: '#courses' },
     { img: 'math.png', en: 'Free demo class every Saturday', ne: 'हरेक शनिबार निःशुल्क डेमो क्लास', color: '#22345c', link: '#contact' },
     { img: 'Desktop.png', en: 'Download free study notes', ne: 'निःशुल्क अध्ययन नोट डाउनलोड गर्नुहोस्', color: '#8a5a00', link: '#downloads' }
   ],
   slides: [
-    { img: 'Desktop.png', bg: 'linear-gradient(135deg,#14213d,#3a5a98)',
+    { img: '/images/12345.png', bg: 'linear-gradient(135deg,#14213d,#3a5a98)',
       en: ['Learn with clarity', 'Step-by-step lessons for every level.'], ne: ['स्पष्ट रूपमा सिक्नुहोस्', 'हरेक तहका लागि चरणबद्ध पाठहरू।'] },
     { img: 'math.png', bg: 'linear-gradient(135deg,#6b0f2a,#b3123a)',
       en: ['Practice that counts', 'Model questions and mock tests you can trust.'], ne: ['अर्थपूर्ण अभ्यास', 'भरपर्दा नमुना प्रश्न र मक अभ्यास।'] },
